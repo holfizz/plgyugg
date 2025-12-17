@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2024-12-17 12:00">
+<shop>
+<name>UGG Москва</name>
+<company>UGG Москва - Интернет-магазин угги</company>
+<url>https://plgyugg.vercel.app</url>
+<currencies>
+<currency id="RUB" rate="1"/>
+</currencies>
+<categories>
+<category id="1">Женские угги</category>
+<category id="2">Мужские угги</category>
+<category id="3">Classic Mini</category>
+<category id="4">Ultra Mini</category>
+<category id="5">Tazz</category>
+<category id="6">Tasman</category>
+</categories>
+<delivery-options>
+<option cost="0" days="1-3" order-before="18"/>
+</delivery-options>
+<offers>
+<!-- Женские угги Classic Mini -->
+<offer id="1" available="true">
+<url>https://plgyugg.vercel.app/women</url>
+<price>8000</price>
+<currencyId>RUB</currencyId>
+<categoryId>1</categoryId>
+<picture>https://plgyugg.vercel.app/caregories/ultra_mini.webp</picture>
+<delivery>true</delivery>
+<name>UGG Classic Mini женские</name>
+<vendor>UGG</vendor>
+<description>Женские угги UGG Classic Mini. Качественная обувь с натуральной овчиной. Бесплатная доставка по Москве и МО. Все размеры в наличии.</description>
+<sales_notes>Бесплатная доставка по Москве</sales_notes>
+<manufacturer_warranty>true</manufacturer_warranty>
+<country_of_origin>Австралия</country_of_origin>
+</offer>
+
+<!-- Женские угги Ultra Mini -->
+<offer id="2" available="true">
+<url>https://plgyugg.vercel.app/women</url>
+<price>8000</price>
+<currencyId>RUB</currencyId>
+<categoryId>1</categoryId>
+<picture>https://plgyugg.vercel.app/caregories/ultra_mini.webp</picture>
+<delivery>true</delivery>
+<name>UGG Ultra Mini женские</name>
+<vendor>UGG</vendor>
+<description>Женские угги UGG Ultra Mini. Стильные короткие угги. Качественная обувь по доступной цене. Бесплатная доставка.</description>
+<sales_notes>Бесплатная доставка по Москве и МО</sales_notes>
+<manufacturer_warranty>true</manufacturer_warranty>
+<country_of_origin>Австралия</country_of_origin>
+</offer>
+
+<!-- Мужские угги Tasman -->
+<offer id="3" available="true">
+<url>https://plgyugg.vercel.app/men</url>
+<price>9000</price>
+<currencyId>RUB</currencyId>
+<categoryId>2</categoryId>
+<picture>https://plgyugg.vercel.app/categories_men/tasman.webp</picture>
+<delivery>true</delivery>
+<name>UGG Tasman мужские</name>
+<vendor>UGG</vendor>
+<description>Мужские угги UGG Tasman. Качественная обувь с натуральной овчиной. Бесплатная доставка по Москве и МО. Все размеры в наличии.</description>
+<sales_notes>Бесплатная доставка по Москве</sales_notes>
+<manufacturer_warranty>true</manufacturer_warranty>
+<country_of_origin>Австралия</country_of_origin>
+</offer>
+
+</offers>
+</shop>
+</yml_catalog>

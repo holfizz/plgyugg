@@ -1,0 +1,57 @@
+User-agent: *
+Allow: /
+
+# Разрешаем индексацию основных разделов
+Allow: /product/
+Allow: /collections/
+Allow: /super-star/
+Allow: /women/
+Allow: /men/
+Allow: /size-guide/
+Allow: /about/
+Allow: /contacts/
+
+# Разрешаем статические ресурсы
+Allow: /*.js
+Allow: /*.css
+Allow: /*.png
+Allow: /*.jpg
+Allow: /*.jpeg
+Allow: /*.gif
+Allow: /*.svg
+Allow: /*.webp
+Allow: /*.ico
+
+# Запрещаем служебные страницы
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+Disallow: /cart/
+Disallow: /favorites/
+Disallow: /_next/
+Disallow: /node_modules/
+
+# Основная карта сайта
+Sitemap: https://ggoose.vercel.app/sitemap.xml
+
+# Настройки для Yandex
+User-agent: Yandex
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+Host: ggoose.vercel.app
+Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&fbclid&gclid
+
+# Настройки для Google
+User-agent: Googlebot
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+Crawl-delay: 1
+
+# Настройки для Bing
+User-agent: Bingbot
+Disallow: /admin/
+Disallow: /private/
+Disallow: /api/
+Crawl-delay: 1 

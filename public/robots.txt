@@ -1,0 +1,77 @@
+# robots.txt для UGG Москва - Интернет-магазин угги
+# Купить угги UGG в Москве недорого от 8000₽
+
+User-agent: *
+Allow: /
+Allow: /women
+Allow: /men
+Allow: /collections
+Allow: /product/
+Allow: /about
+Allow: /contact
+Disallow: /api/
+Disallow: /cart
+Disallow: /favorites
+Disallow: /_next/
+Disallow: /admin/
+Disallow: /*?*add-to-cart=*
+Disallow: /*?*removed_item=*
+
+# Sitemap
+Sitemap: https://plgyugg.vercel.app/sitemap.xml
+Sitemap: https://plgyugg.vercel.app/products-feed.xml
+Sitemap: https://plgyugg.vercel.app/yandex-market.yml
+Sitemap: https://plgyugg.vercel.app/yandex-turbo.xml
+
+# Crawl-delay для вежливого краулинга
+Crawl-delay: 0.5
+
+# Специальные правила для Яндекса
+User-agent: Yandex
+Allow: /
+Allow: /women
+Allow: /men
+Allow: /collections
+Allow: /product/
+Disallow: /api/
+Disallow: /cart
+Disallow: /favorites
+Clean-param: utm_source&utm_medium&utm_campaign&fbclid&gclid
+
+# Специальные правила для Google
+User-agent: Googlebot
+Allow: /
+Allow: /women
+Allow: /men
+Allow: /collections
+Allow: /product/
+Disallow: /api/
+Disallow: /cart
+Disallow: /favorites
+
+# Специальные правила для Google Images
+User-agent: Googlebot-Image
+Allow: /
+Allow: /public/
+Allow: /caregories/
+Allow: /categories_men/
+Allow: /images/
+
+# Блокируем плохих ботов
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+# Host (для Яндекса)
+Host: plgyugg.vercel.app

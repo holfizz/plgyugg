@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss xmlns:yandex="http://news.yandex.ru" xmlns:media="http://search.yahoo.com/mrss/" xmlns:turbo="http://turbo.yandex.ru" version="2.0">
+  <channel>
+    <title>UGG Москва - Интернет-магазин угги</title>
+    <link>https://plgyugg.vercel.app</link>
+    <description>Купить угги UGG в Москве недорого. Качественная обувь с доставкой. Цены от 8000₽</description>
+    <language>ru</language>
+    
+    <item turbo="true">
+      <title>Купить угги UGG в Москве недорого | Цены от 8000₽</title>
+      <link>https://plgyugg.vercel.app</link>
+      <turbo:content>
+        <![CDATA[
+          <header>
+            <h1>Купить угги UGG в Москве недорого</h1>
+            <h2>Качественные угги от 8000₽ с бесплатной доставкой</h2>
+          </header>
+          <p>Интернет-магазин угги UGG в Москве. Женские и мужские угги Classic Mini, Ultra Mini, Tazz, Tasman по доступным ценам.</p>
+          <p><strong>Цены от 8000₽</strong></p>
+          <p><strong>Бесплатная доставка по Москве и МО</strong></p>
+          <p><strong>Все размеры в наличии</strong></p>
+          <p>Телефон: +7 988 877-80-89</p>
+        ]]>
+      </turbo:content>
+    </item>
+    
+    <item turbo="true">
+      <title>Женские угги UGG в Москве - от 8000₽</title>
+      <link>https://plgyugg.vercel.app/women</link>
+      <turbo:content>
+        <![CDATA[
+          <header>
+            <h1>Женские угги UGG в Москве</h1>
+            <h2>Купить недорого от 8000₽</h2>
+          </header>
+          <p>Купить женские угги UGG в Москве недорого. Classic Mini, Ultra Mini, Tazz, Tasman и другие модели.</p>
+          <p><strong>Цены от 8000₽</strong></p>
+          <p><strong>Бесплатная доставка</strong></p>
+          <p><strong>Все размеры в наличии</strong></p>
+        ]]>
+      </turbo:content>
+    </item>
+    
+    <item turbo="true">
+      <title>Мужские угги UGG в Москве - от 8000₽</title>
+      <link>https://plgyugg.vercel.app/men</link>
+      <turbo:content>
+        <![CDATA[
+          <header>
+            <h1>Мужские угги UGG в Москве</h1>
+            <h2>Купить недорого от 8000₽</h2>
+          </header>
+          <p>Купить мужские угги UGG в Москве недорого. Neumel, Tasman, Classic Short и другие модели.</p>
+          <p><strong>Цены от 8000₽</strong></p>
+          <p><strong>Качественные угги по доступным ценам</strong></p>
+          <p><strong>Бесплатная доставка по МСК и МО</strong></p>
+        ]]>
+      </turbo:content>
+    </item>
+    
+  </channel>
+</rss>
