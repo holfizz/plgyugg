@@ -36,10 +36,14 @@ const Header = () => {
 
 	return (
 		<>
-			<div className='sticky top-0 left-0 right-0 z-50 bg-red-700 text-white py-2 text-center'>
+			<div className='sticky top-0 left-0 right-0 z-50 bg-stone-900 text-stone-50 py-2 text-center'>
 				<div className='max-w-7xl mx-auto px-2'>
-					<p className='font-medium text-[9px] md:text-xs whitespace-nowrap overflow-hidden text-ellipsis'>
-						🎄 ДОСТАВКА ПО МОСКВЕ В ДЕНЬ ОБРАЩЕНИЯ • ОПЛАТА ПОСЛЕ ПРИМЕРКИ 🎁
+					<p
+						className='font-medium text-[9px] md:text-xs whitespace-nowrap overflow-hidden text-ellipsis uppercase tracking-wide'
+						style={{ fontFamily: 'var(--font-din-pro)' }}
+					>
+						Угги UGG от 8000₽ • Доставка день в день по Москве • Оплата после
+						примерки
 					</p>
 				</div>
 			</div>
@@ -238,13 +242,6 @@ const Header = () => {
 								</Link>
 							</div>
 							<div className='mt-4 pt-4 border-t border-gray-200'>
-								<div className='flex justify-center mb-3'>
-									<img
-										src='/logo.png'
-										alt='UGG'
-										className='w-[220px] object-contain'
-									/>
-								</div>
 								<p className='text-xs text-gray-500 px-3'>
 									Телефон: +7 988 877-80-89
 								</p>

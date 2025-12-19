@@ -81,7 +81,7 @@ ${items
 
 		// Отправка на email через Resend
 		const RESEND_API_KEY = process.env.RESEND_API_KEY
-		const EMAIL_TO = process.env.EMAIL || '13jahkhu13@mail.ru'
+		const EMAIL_TO = process.env.EMAIL || 'revaz.khubaev@mail.ru'
 
 		if (RESEND_API_KEY) {
 			try {

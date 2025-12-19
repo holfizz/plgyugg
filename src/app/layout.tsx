@@ -78,7 +78,7 @@ export const metadata: Metadata = {
 	category: 'fashion',
 	other: {
 		'og:phone_number': '+7 988 877-80-89',
-		'og:email': '13jahkhu13@mail.ru',
+		'og:email': 'revaz.khubaev@mail.ru',
 		'og:locality': 'Москва',
 		'og:country-name': 'Россия',
 	},
@@ -186,7 +186,7 @@ export default function RootLayout({
 								'Купить угги UGG в Москве недорого. Качественная обувь UGG с доставкой по МСК. Цены от 8000₽.',
 							image: 'https://plgyugg.vercel.app/logo.png',
 							telephone: '+7 988 877-80-89',
-							email: '13jahkhu13@mail.ru',
+							email: 'revaz.khubaev@mail.ru',
 							url: 'https://plgyugg.vercel.app',
 							address: {
 								'@type': 'PostalAddress',

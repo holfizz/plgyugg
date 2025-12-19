@@ -174,7 +174,7 @@ export default function TermsPage() {
 								По всем вопросам обращайтесь:
 							</p>
 							<ul className='text-sm text-gray-700 space-y-2'>
-								<li>Email: 13jahkhu13@mail.ru</li>
+								<li>Email: revaz.khubaev@mail.ru</li>
 								<li>Telegram: @plgymanager</li>
 								<li>WhatsApp: +7 988 877-80-89</li>
 								<li>Телефон: +7 988 877-80-89</li>
