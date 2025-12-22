@@ -11,13 +11,13 @@ export const metadata: Metadata = {
 		title: 'Купить женские угги UGG в Москве недорого | Цены от 8000₽',
 		description:
 			'Женские угги UGG с доставкой по Москве. Classic Mini, Ultra Mini, Tazz, Tasman и другие модели. Качественные угги от 8000₽!',
-		url: 'https://plgyugg.vercel.app/women',
+		url: 'https://plgyugg.ru/women',
 		siteName: 'UGG Москва',
 		locale: 'ru_RU',
 		type: 'website',
 		images: [
 			{
-				url: 'https://plgyugg.vercel.app/caregories/ultra_mini.webp',
+				url: 'https://plgyugg.ru/caregories/ultra_mini.webp',
 				width: 1200,
 				height: 630,
 				alt: 'Женские угги UGG в Москве - купить недорого от 8000₽',
@@ -45,7 +45,7 @@ export default function WomenLayout({
 						name: 'Женские угги UGG в Москве',
 						description:
 							'Купить женские угги UGG в Москве недорого. Цены от 8000₽. Бесплатная доставка.',
-						url: 'https://plgyugg.vercel.app/women',
+						url: 'https://plgyugg.ru/women',
 						breadcrumb: {
 							'@type': 'BreadcrumbList',
 							itemListElement: [
@@ -53,13 +53,13 @@ export default function WomenLayout({
 									'@type': 'ListItem',
 									position: 1,
 									name: 'Главная',
-									item: 'https://plgyugg.vercel.app',
+									item: 'https://plgyugg.ru',
 								},
 								{
 									'@type': 'ListItem',
 									position: 2,
 									name: 'Женские угги',
-									item: 'https://plgyugg.vercel.app/women',
+									item: 'https://plgyugg.ru/women',
 								},
 							],
 						},

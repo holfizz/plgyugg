@@ -20,7 +20,7 @@ const ProductStructuredData: React.FC<ProductStructuredDataProps> = ({
 		brand: {
 			'@type': 'Brand',
 			name: 'UGG',
-			logo: 'https://plgyugg.vercel.app/logo.png',
+			logo: 'https://plgyugg.ru/logo.png',
 		},
 		manufacturer: {
 			'@type': 'Organization',
@@ -37,7 +37,7 @@ const ProductStructuredData: React.FC<ProductStructuredDataProps> = ({
 		material: 'Натуральная овчина, замша',
 		offers: {
 			'@type': 'Offer',
-			url: `https://plgyugg.vercel.app/product/${product.id}`,
+			url: `https://plgyugg.ru/product/${product.id}`,
 			priceCurrency: 'RUB',
 			price: product.price,
 			priceValidUntil: new Date(Date.now() + 365 * 24 * 60 * 60 * 1000)
@@ -48,7 +48,7 @@ const ProductStructuredData: React.FC<ProductStructuredDataProps> = ({
 			seller: {
 				'@type': 'Organization',
 				name: 'UGG Russia',
-				url: 'https://plgyugg.vercel.app',
+				url: 'https://plgyugg.ru',
 			},
 			shippingDetails: {
 				'@type': 'OfferShippingDetails',

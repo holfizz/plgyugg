@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 		title: 'Каталог угги UGG | Все коллекции в Москве',
 		description:
 			'Полный каталог оригинальных угги UGG. Все коллекции с доставкой по Москве.',
-		url: 'https://plgyugg.vercel.app/collections',
+		url: 'https://plgyugg.ru/collections',
 		siteName: 'UGG Москва',
 		locale: 'ru_RU',
 		type: 'website',

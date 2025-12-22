@@ -27,7 +27,7 @@ const SEOHead: React.FC<SEOHeadProps> = ({
 	description,
 	keywords,
 	canonicalUrl,
-	ogImage = 'https://plgyugg.vercel.app/logo.png',
+	ogImage = 'https://plgyugg.ru/logo.png',
 	ogType = 'website',
 	productData,
 	breadcrumbs = [],
@@ -47,8 +47,8 @@ const SEOHead: React.FC<SEOHeadProps> = ({
 			'@context': 'https://schema.org',
 			'@type': 'Organization',
 			name: 'UGG Russia',
-			url: 'https://plgyugg.vercel.app',
-			logo: 'https://plgyugg.vercel.app/logo.png',
+			url: 'https://plgyugg.ru',
+			logo: 'https://plgyugg.ru/logo.png',
 			description:
 				'Официальный представитель UGG в России. Оригинальная австралийская обувь премиум класса с натуральной овчиной.',
 			address: {
@@ -75,12 +75,12 @@ const SEOHead: React.FC<SEOHeadProps> = ({
 			'@context': 'https://schema.org',
 			'@type': 'WebSite',
 			name: 'UGG Russia',
-			url: 'https://plgyugg.vercel.app',
+			url: 'https://plgyugg.ru',
 			description:
 				'Купить оригинальные UGG в России. Австралийские угги и ботинки премиум класса с натуральной овчиной и доставкой по всей стране.',
 			potentialAction: {
 				'@type': 'SearchAction',
-				target: 'https://plgyugg.vercel.app/search?q={search_term_string}',
+				target: 'https://plgyugg.ru/search?q={search_term_string}',
 				'query-input': 'required name=search_term_string',
 			},
 			publisher: {

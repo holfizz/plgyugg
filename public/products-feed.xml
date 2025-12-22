@@ -2,7 +2,7 @@
 <rss xmlns:g="http://base.google.com/ns/1.0" version="2.0">
   <channel>
     <title>UGG Москва - Каталог товаров</title>
-    <link>https://plgyugg.vercel.app</link>
+    <link>https://plgyugg.ru</link>
     <description>Купить угги UGG в Москве недорого. Цены от 8000₽</description>
     
     <!-- Пример товара - Женские угги Classic Mini -->
@@ -10,8 +10,8 @@
       <g:id>ugg-classic-mini-women</g:id>
       <g:title>UGG Classic Mini женские - купить в Москве</g:title>
       <g:description>Женские угги UGG Classic Mini. Качественная обувь с натуральной овчиной. Бесплатная доставка по Москве.</g:description>
-      <g:link>https://plgyugg.vercel.app/women</g:link>
-      <g:image_link>https://plgyugg.vercel.app/caregories/ultra_mini.webp</g:image_link>
+      <g:link>https://plgyugg.ru/women</g:link>
+      <g:image_link>https://plgyugg.ru/caregories/ultra_mini.webp</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>8000 RUB</g:price>
@@ -30,8 +30,8 @@
       <g:id>ugg-ultra-mini-women</g:id>
       <g:title>UGG Ultra Mini женские - купить в Москве недорого</g:title>
       <g:description>Женские угги UGG Ultra Mini. Стильные короткие угги. Качественная обувь по доступной цене. Доставка бесплатно.</g:description>
-      <g:link>https://plgyugg.vercel.app/women</g:link>
-      <g:image_link>https://plgyugg.vercel.app/caregories/ultra_mini.webp</g:image_link>
+      <g:link>https://plgyugg.ru/women</g:link>
+      <g:image_link>https://plgyugg.ru/caregories/ultra_mini.webp</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>8000 RUB</g:price>
@@ -50,8 +50,8 @@
       <g:id>ugg-tasman-men</g:id>
       <g:title>UGG Tasman мужские - купить в Москве</g:title>
       <g:description>Мужские угги UGG Tasman. Качественная обувь с натуральной овчиной. Бесплатная доставка по Москве и МО.</g:description>
-      <g:link>https://plgyugg.vercel.app/men</g:link>
-      <g:image_link>https://plgyugg.vercel.app/categories_men/tasman.webp</g:image_link>
+      <g:link>https://plgyugg.ru/men</g:link>
+      <g:image_link>https://plgyugg.ru/categories_men/tasman.webp</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
       <g:price>9000 RUB</g:price>

@@ -157,7 +157,7 @@
 1. **Отправить в Google Search Console**
 
    - Перейти: https://search.google.com/search-console/
-   - Добавить сайт: https://ggoose.vercel.app
+   - Добавить сайт: https://plgyugg.ru
    - Подтвердить через файл (уже создан)
    - Отправить sitemap.xml
 

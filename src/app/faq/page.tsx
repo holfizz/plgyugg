@@ -6,7 +6,7 @@ export const metadata: Metadata = {
 	description:
 		'Ответы на часто задаваемые вопросы о покупке обуви Golden Goose: доставка, оплата, размеры, гарантия, уход за обувью. Официальный дилер в России.',
 	alternates: {
-		canonical: 'https://ggoose.vercel.app/faq',
+		canonical: 'https://plgyugg.ru/faq',
 	},
 }
 

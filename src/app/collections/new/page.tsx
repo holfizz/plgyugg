@@ -274,7 +274,7 @@ const NewCollectionPage = () => {
 			name: 'Новинки Golden Goose',
 			description:
 				'Последние поступления коллекций Golden Goose - новые модели премиальной итальянской обуви',
-			url: 'https://ggoose.vercel.app/collections/new',
+			url: 'https://plgyugg.ru/collections/new',
 			mainContentOfPage: {
 				'@type': 'WebPageElement',
 				cssSelector: '.main-content',
@@ -286,19 +286,19 @@ const NewCollectionPage = () => {
 						'@type': 'ListItem',
 						position: 1,
 						name: 'Главная',
-						item: 'https://ggoose.vercel.app',
+						item: 'https://plgyugg.ru',
 					},
 					{
 						'@type': 'ListItem',
 						position: 2,
 						name: 'Коллекции',
-						item: 'https://ggoose.vercel.app/collections',
+						item: 'https://plgyugg.ru/collections',
 					},
 					{
 						'@type': 'ListItem',
 						position: 3,
 						name: 'Новинки',
-						item: 'https://ggoose.vercel.app/collections/new',
+						item: 'https://plgyugg.ru/collections/new',
 					},
 				],
 			},

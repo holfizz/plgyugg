@@ -37,7 +37,7 @@ export async function POST(request: NextRequest) {
 			message += `   👟 Размер: ${item.size}\n`
 			message += `   📊 Количество: ${item.quantity}\n`
 			message += `   💰 Цена: ${item.product.price.toLocaleString()} ₽\n`
-			message += `   🔗 Ссылка: https://ggoose.vercel.app/product/${item.product.id}\n\n`
+			message += `   🔗 Ссылка: https://plgyugg.ru/product/${item.product.id}\n\n`
 		})
 
 		message += `💵 ИТОГО: ${orderData.cartTotal.toLocaleString()} ₽\n\n`

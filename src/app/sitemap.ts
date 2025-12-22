@@ -3,7 +3,7 @@ import { products } from './data/products'
 
 export default function sitemap(): MetadataRoute.Sitemap {
 	// Базовый URL сайта
-	const baseUrl = 'https://plgyugg.vercel.app'
+	const baseUrl = 'https://plgyugg.ru'
 
 	// Получаем текущую дату для lastModified
 	const currentDate = new Date()

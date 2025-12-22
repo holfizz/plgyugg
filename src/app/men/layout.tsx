@@ -11,13 +11,13 @@ export const metadata: Metadata = {
 		title: 'Купить мужские угги UGG в Москве недорого | Цены от 8000₽',
 		description:
 			'Мужские угги UGG с доставкой по Москве. Neumel, Tasman, Classic Short и другие модели. Качественные угги от 8000₽!',
-		url: 'https://plgyugg.vercel.app/men',
+		url: 'https://plgyugg.ru/men',
 		siteName: 'UGG Москва',
 		locale: 'ru_RU',
 		type: 'website',
 		images: [
 			{
-				url: 'https://plgyugg.vercel.app/categories_men/tasman.webp',
+				url: 'https://plgyugg.ru/categories_men/tasman.webp',
 				width: 1200,
 				height: 630,
 				alt: 'Мужские угги UGG в Москве - купить недорого от 8000₽',
@@ -41,7 +41,7 @@ export default function MenLayout({ children }: { children: React.ReactNode }) {
 						name: 'Мужские угги UGG в Москве',
 						description:
 							'Купить мужские угги UGG в Москве недорого. Цены от 8000₽. Бесплатная доставка.',
-						url: 'https://plgyugg.vercel.app/men',
+						url: 'https://plgyugg.ru/men',
 						breadcrumb: {
 							'@type': 'BreadcrumbList',
 							itemListElement: [
@@ -49,13 +49,13 @@ export default function MenLayout({ children }: { children: React.ReactNode }) {
 									'@type': 'ListItem',
 									position: 1,
 									name: 'Главная',
-									item: 'https://plgyugg.vercel.app',
+									item: 'https://plgyugg.ru',
 								},
 								{
 									'@type': 'ListItem',
 									position: 2,
 									name: 'Мужские угги',
-									item: 'https://plgyugg.vercel.app/men',
+									item: 'https://plgyugg.ru/men',
 								},
 							],
 						},

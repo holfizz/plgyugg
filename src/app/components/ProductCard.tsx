@@ -64,7 +64,7 @@ const ProductCard = ({
 			price: price,
 			priceCurrency: 'RUB',
 			availability: 'https://schema.org/InStock',
-			url: `https://plgyugg.vercel.app/product/${id}`,
+			url: `https://plgyugg.ru/product/${id}`,
 		},
 	}
 

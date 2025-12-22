@@ -86,18 +86,16 @@ export default function ProductPage() {
 								name: product.title,
 								description: product.description,
 								image: product.images.map(img =>
-									img.startsWith('http')
-										? img
-										: `https://plgyugg.vercel.app${img}`
+									img.startsWith('http') ? img : `https://plgyugg.ru${img}`
 								),
 								brand: {
 									'@type': 'Brand',
 									name: 'UGG',
-									logo: 'https://plgyugg.vercel.app/logo.png',
+									logo: 'https://plgyugg.ru/logo.png',
 								},
 								offers: {
 									'@type': 'Offer',
-									url: `https://plgyugg.vercel.app/product/${product.id}`,
+									url: `https://plgyugg.ru/product/${product.id}`,
 									priceCurrency: 'RUB',
 									price: product.price,
 									priceValidUntil: '2025-12-31',
@@ -106,8 +104,8 @@ export default function ProductPage() {
 									seller: {
 										'@type': 'Organization',
 										name: 'UGG Москва',
-										url: 'https://plgyugg.vercel.app',
-										logo: 'https://plgyugg.vercel.app/logo.png',
+										url: 'https://plgyugg.ru',
+										logo: 'https://plgyugg.ru/logo.png',
 									},
 									shippingDetails: {
 										'@type': 'OfferShippingDetails',
@@ -204,12 +202,12 @@ export default function ProductPage() {
 									{
 										'@type': 'Product',
 										name: 'UGG Classic Mini',
-										url: 'https://plgyugg.vercel.app/collections?collection=Classic+Mini',
+										url: 'https://plgyugg.ru/collections?collection=Classic+Mini',
 									},
 									{
 										'@type': 'Product',
 										name: 'UGG Ultra Mini',
-										url: 'https://plgyugg.vercel.app/collections?collection=Ultra+Mini',
+										url: 'https://plgyugg.ru/collections?collection=Ultra+Mini',
 									},
 								],
 							}),
@@ -226,7 +224,7 @@ export default function ProductPage() {
 										'@type': 'ListItem',
 										position: 1,
 										name: 'Главная',
-										item: 'https://plgyugg.vercel.app',
+										item: 'https://plgyugg.ru',
 									},
 									{
 										'@type': 'ListItem',
@@ -237,13 +235,13 @@ export default function ProductPage() {
 												: product.category === 'men'
 												? 'Мужские'
 												: 'Детские',
-										item: `https://plgyugg.vercel.app/${product.category}`,
+										item: `https://plgyugg.ru/${product.category}`,
 									},
 									{
 										'@type': 'ListItem',
 										position: 3,
 										name: product.title,
-										item: `https://plgyugg.vercel.app/product/${product.id}`,
+										item: `https://plgyugg.ru/product/${product.id}`,
 									},
 								],
 							}),

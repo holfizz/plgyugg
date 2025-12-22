@@ -26,12 +26,12 @@ export const metadata: Metadata = {
 		email: true,
 		address: true,
 	},
-	metadataBase: new URL('https://plgyugg.vercel.app'),
+	metadataBase: new URL('https://plgyugg.ru'),
 	alternates: {
 		canonical: '/',
 		languages: {
-			'ru-RU': 'https://plgyugg.vercel.app',
-			'en-US': 'https://plgyugg.vercel.app',
+			'ru-RU': 'https://plgyugg.ru',
+			'en-US': 'https://plgyugg.ru',
 		},
 	},
 	openGraph: {
@@ -39,11 +39,11 @@ export const metadata: Metadata = {
 			'Купить угги UGG в Москве недорого | Интернет-магазин угги МСК | От 8000₽',
 		description:
 			'Купить угги UGG в Москве с бесплатной доставкой. Женские и мужские угги Classic Mini, Ultra Mini, Tazz, Tasman. Цены от 8000₽. Качественные угги по доступным ценам!',
-		url: 'https://plgyugg.vercel.app',
+		url: 'https://plgyugg.ru',
 		siteName: 'UGG Москва - Интернет-магазин угги',
 		images: [
 			{
-				url: 'https://plgyugg.vercel.app/logo.png',
+				url: 'https://plgyugg.ru/logo.png',
 				width: 1200,
 				height: 630,
 				alt: 'Купить угги UGG в Москве недорого - интернет-магазин угги от 8000₽',
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
 		description:
 			'Угги UGG с доставкой по Москве и России. Classic Mini, Ultra Mini, Tazz и другие модели. Качественные угги от 8000₽.',
 		creator: '@ugg_russia',
-		images: ['https://plgyugg.vercel.app/logo.png'],
+		images: ['https://plgyugg.ru/logo.png'],
 	},
 	robots: {
 		index: true,
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
 	},
 	verification: {
 		google: '7af803aefbc7148b',
-		yandex: '8b463955246dc5f2',
+		yandex: '5f4bf87d4ee1b185',
 	},
 	category: 'fashion',
 	other: {
@@ -110,8 +110,8 @@ export default function RootLayout({
 							'@type': 'Organization',
 							name: 'UGG Москва - Интернет-магазин угги',
 							alternateName: ['УГГ Москва', 'Угги МСК', 'UGG МСК'],
-							url: 'https://plgyugg.vercel.app',
-							logo: 'https://plgyugg.vercel.app/logo.png',
+							url: 'https://plgyugg.ru',
+							logo: 'https://plgyugg.ru/logo.png',
 							description:
 								'Интернет-магазин угги UGG в Москве. Купить качественные угги с доставкой по МСК и России. Цены от 8000₽.',
 							sameAs: [
@@ -162,12 +162,12 @@ export default function RootLayout({
 							'@type': 'WebSite',
 							name: 'UGG Москва - Купить угги в Москве от 8000₽',
 							alternateName: 'Угги МСК',
-							url: 'https://plgyugg.vercel.app',
+							url: 'https://plgyugg.ru',
 							description: 'Интернет-магазин угги UGG в Москве. Цены от 8000₽',
 							potentialAction: {
 								'@type': 'SearchAction',
 								target:
-									'https://plgyugg.vercel.app/collections?search={search_term_string}',
+									'https://plgyugg.ru/collections?search={search_term_string}',
 								'query-input': 'required name=search_term_string',
 							},
 						}),
@@ -179,15 +179,15 @@ export default function RootLayout({
 						__html: JSON.stringify({
 							'@context': 'https://schema.org',
 							'@type': 'LocalBusiness',
-							'@id': 'https://plgyugg.vercel.app/#localbusiness',
+							'@id': 'https://plgyugg.ru/#localbusiness',
 							name: 'UGG Москва - Магазин угги',
 							alternateName: 'Угги в Москве',
 							description:
 								'Купить угги UGG в Москве недорого. Качественная обувь UGG с доставкой по МСК. Цены от 8000₽.',
-							image: 'https://plgyugg.vercel.app/logo.png',
+							image: 'https://plgyugg.ru/logo.png',
 							telephone: '+7 988 877-80-89',
 							email: 'revaz.khubaev@mail.ru',
-							url: 'https://plgyugg.vercel.app',
+							url: 'https://plgyugg.ru',
 							address: {
 								'@type': 'PostalAddress',
 								addressCountry: 'RU',
@@ -233,12 +233,12 @@ export default function RootLayout({
 									{
 										'@type': 'OfferCatalog',
 										name: 'Женские угги',
-										url: 'https://plgyugg.vercel.app/women',
+										url: 'https://plgyugg.ru/women',
 									},
 									{
 										'@type': 'OfferCatalog',
 										name: 'Мужские угги',
-										url: 'https://plgyugg.vercel.app/men',
+										url: 'https://plgyugg.ru/men',
 									},
 								],
 							},
@@ -252,7 +252,7 @@ export default function RootLayout({
 							'@context': 'https://schema.org',
 							'@type': 'Store',
 							name: 'UGG Москва - Интернет-магазин угги',
-							image: 'https://plgyugg.vercel.app/logo.png',
+							image: 'https://plgyugg.ru/logo.png',
 							telephone: '+7 988 877-80-89',
 							address: {
 								'@type': 'PostalAddress',
@@ -278,7 +278,7 @@ export default function RootLayout({
 									closes: '21:00',
 								},
 							],
-							url: 'https://plgyugg.vercel.app',
+							url: 'https://plgyugg.ru',
 							paymentAccepted:
 								'Наличные, кредитные карты, Apple Pay, Google Pay',
 							hasMap: 'https://maps.google.com/?q=Москва,+ул.+Тверская,+10',
@@ -299,25 +299,25 @@ export default function RootLayout({
 									'@type': 'ListItem',
 									position: 1,
 									name: 'UGG Classic Mini',
-									url: 'https://plgyugg.vercel.app/collections?collection=Classic+Mini',
+									url: 'https://plgyugg.ru/collections?collection=Classic+Mini',
 								},
 								{
 									'@type': 'ListItem',
 									position: 2,
 									name: 'UGG Ultra Mini',
-									url: 'https://plgyugg.vercel.app/collections?collection=Ultra+Mini',
+									url: 'https://plgyugg.ru/collections?collection=Ultra+Mini',
 								},
 								{
 									'@type': 'ListItem',
 									position: 3,
 									name: 'UGG Tazz',
-									url: 'https://plgyugg.vercel.app/collections?collection=Tazz',
+									url: 'https://plgyugg.ru/collections?collection=Tazz',
 								},
 								{
 									'@type': 'ListItem',
 									position: 4,
 									name: 'UGG Tasman',
-									url: 'https://plgyugg.vercel.app/collections?collection=Tasman',
+									url: 'https://plgyugg.ru/collections?collection=Tasman',
 								},
 							],
 						}),
@@ -377,7 +377,7 @@ export default function RootLayout({
 									'@type': 'ListItem',
 									position: 1,
 									name: 'Главная',
-									item: 'https://plgyugg.vercel.app',
+									item: 'https://plgyugg.ru',
 								},
 							],
 						}),
@@ -398,7 +398,7 @@ export default function RootLayout({
 									itemOffered: {
 										'@type': 'Product',
 										name: 'Женские угги UGG',
-										url: 'https://plgyugg.vercel.app/women',
+										url: 'https://plgyugg.ru/women',
 									},
 								},
 								{
@@ -406,7 +406,7 @@ export default function RootLayout({
 									itemOffered: {
 										'@type': 'Product',
 										name: 'Мужские угги UGG',
-										url: 'https://plgyugg.vercel.app/men',
+										url: 'https://plgyugg.ru/men',
 									},
 								},
 							],
@@ -420,9 +420,9 @@ export default function RootLayout({
 							'@context': 'https://schema.org',
 							'@type': 'ShoeStore',
 							name: 'UGG Москва',
-							image: 'https://plgyugg.vercel.app/logo.png',
-							'@id': 'https://plgyugg.vercel.app',
-							url: 'https://plgyugg.vercel.app',
+							image: 'https://plgyugg.ru/logo.png',
+							'@id': 'https://plgyugg.ru',
+							url: 'https://plgyugg.ru',
 							telephone: '+7 988 877-80-89',
 							priceRange: '₽₽',
 							address: {
@@ -454,12 +454,8 @@ export default function RootLayout({
 						}),
 					}}
 				/>
-				<link
-					rel='alternate'
-					hrefLang='ru-RU'
-					href='https://plgyugg.vercel.app'
-				/>
-				<link rel='canonical' href='https://plgyugg.vercel.app' />
+				<link rel='alternate' hrefLang='ru-RU' href='https://plgyugg.ru' />
+				<link rel='canonical' href='https://plgyugg.ru' />
 				<link rel='icon' href='/favicon.ico' sizes='32x32' />
 				<link rel='icon' href='/logo.png' type='image/png' />
 				<link rel='apple-touch-icon' href='/apple-icon-180.png' />

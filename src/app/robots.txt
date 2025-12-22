@@ -32,14 +32,14 @@ Disallow: /_next/
 Disallow: /node_modules/
 
 # Основная карта сайта
-Sitemap: https://ggoose.vercel.app/sitemap.xml
+Sitemap: https://plgyugg.ru/sitemap.xml
 
 # Настройки для Yandex
 User-agent: Yandex
 Disallow: /admin/
 Disallow: /private/
 Disallow: /api/
-Host: ggoose.vercel.app
+Host: plgyugg.app
 Clean-param: utm_source&utm_medium&utm_campaign&utm_content&utm_term&fbclid&gclid
 
 # Настройки для Google

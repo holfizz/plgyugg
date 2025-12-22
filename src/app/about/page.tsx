@@ -391,12 +391,12 @@ export default function AboutPage() {
 						name: 'О магазине угги UGG в Москве',
 						description:
 							'Интернет-магазин угги UGG с доставкой по России. Качественные угги по доступным ценам от 8000₽.',
-						url: 'https://plgyugg.vercel.app/about',
+						url: 'https://plgyugg.ru/about',
 						mainEntity: {
 							'@type': 'Organization',
 							name: 'UGG Москва',
-							url: 'https://plgyugg.vercel.app',
-							logo: 'https://plgyugg.vercel.app/logo.png',
+							url: 'https://plgyugg.ru',
+							logo: 'https://plgyugg.ru/logo.png',
 							contactPoint: {
 								'@type': 'ContactPoint',
 								telephone: '+7 988 877-80-89',

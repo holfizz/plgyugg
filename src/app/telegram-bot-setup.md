@@ -41,7 +41,7 @@
    👟 Размер: 39
    📊 Количество: 1
    💰 Цена: 24,990 ₽
-   🔗 Ссылка: https://ggoose.vercel.app/product/...
+   🔗 Ссылка: https://plgyugg.ru/product/...
 
 💵 ИТОГО: 24,990 ₽
 

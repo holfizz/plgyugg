@@ -18,10 +18,10 @@ Disallow: /*?*add-to-cart=*
 Disallow: /*?*removed_item=*
 
 # Sitemap
-Sitemap: https://plgyugg.vercel.app/sitemap.xml
-Sitemap: https://plgyugg.vercel.app/products-feed.xml
-Sitemap: https://plgyugg.vercel.app/yandex-market.yml
-Sitemap: https://plgyugg.vercel.app/yandex-turbo.xml
+Sitemap: https://plgyugg.ru/sitemap.xml
+Sitemap: https://plgyugg.ru/products-feed.xml
+Sitemap: https://plgyugg.ru/yandex-market.yml
+Sitemap: https://plgyugg.ru/yandex-turbo.xml
 
 # Crawl-delay для вежливого краулинга
 Crawl-delay: 0.5
@@ -74,4 +74,4 @@ User-agent: BLEXBot
 Disallow: /
 
 # Host (для Яндекса)
-Host: plgyugg.vercel.app
+Host: plgyugg.ru

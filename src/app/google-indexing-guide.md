@@ -5,13 +5,13 @@
 ### Добавление сайта:
 
 1. Перейдите в [Google Search Console](https://search.google.com/search-console/)
-2. Добавьте свойство: `https://ggoose.vercel.app`
+2. Добавьте свойство: `https://plgyugg.ru`
 3. Подтвердите владение через HTML-файл (уже создан: `google7af803aefbc7148b.html`)
 
 ### Отправка sitemap:
 
 1. В Search Console перейдите в "Файлы Sitemap"
-2. Добавьте URL: `https://ggoose.vercel.app/sitemap.xml`
+2. Добавьте URL: `https://plgyugg.ru/sitemap.xml`
 
 ## 2. Ускорение индексации
 
@@ -25,12 +25,12 @@
 
 ```bash
 # Основные страницы для приоритетной индексации:
-https://ggoose.vercel.app/
-https://ggoose.vercel.app/women
-https://ggoose.vercel.app/men
-https://ggoose.vercel.app/collections/winter
-https://ggoose.vercel.app/super-star
-https://ggoose.vercel.app/size-guide
+https://plgyugg.ru/
+https://plgyugg.ru/women
+https://plgyugg.ru/men
+https://plgyugg.ru/collections/winter
+https://plgyugg.ru/super-star
+https://plgyugg.ru/size-guide
 ```
 
 ## 3. Внешние ссылки (Backlinks)

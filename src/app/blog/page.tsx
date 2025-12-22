@@ -122,7 +122,7 @@ export default function BlogPage() {
 							name: 'Golden Goose Russia Blog',
 							description:
 								'Статьи о кроссовках Golden Goose: гиды по покупке, обзоры моделей, советы по уходу',
-							url: 'https://ggoose.vercel.app/blog',
+							url: 'https://plgyugg.ru/blog',
 							blogPost: blogPosts.map(post => ({
 								'@type': 'BlogPosting',
 								headline: post.title,

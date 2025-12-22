@@ -2,13 +2,13 @@
 <rss xmlns:yandex="http://news.yandex.ru" xmlns:media="http://search.yahoo.com/mrss/" xmlns:turbo="http://turbo.yandex.ru" version="2.0">
   <channel>
     <title>UGG Москва - Интернет-магазин угги</title>
-    <link>https://plgyugg.vercel.app</link>
+    <link>https://plgyugg.ru</link>
     <description>Купить угги UGG в Москве недорого. Качественная обувь с доставкой. Цены от 8000₽</description>
     <language>ru</language>
     
     <item turbo="true">
       <title>Купить угги UGG в Москве недорого | Цены от 8000₽</title>
-      <link>https://plgyugg.vercel.app</link>
+      <link>https://plgyugg.ru</link>
       <turbo:content>
         <![CDATA[
           <header>
@@ -26,7 +26,7 @@
     
     <item turbo="true">
       <title>Женские угги UGG в Москве - от 8000₽</title>
-      <link>https://plgyugg.vercel.app/women</link>
+      <link>https://plgyugg.ru/women</link>
       <turbo:content>
         <![CDATA[
           <header>
@@ -43,7 +43,7 @@
     
     <item turbo="true">
       <title>Мужские угги UGG в Москве - от 8000₽</title>
-      <link>https://plgyugg.vercel.app/men</link>
+      <link>https://plgyugg.ru/men</link>
       <turbo:content>
         <![CDATA[
           <header>

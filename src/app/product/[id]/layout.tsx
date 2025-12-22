@@ -43,14 +43,14 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 			description: `${
 				product.title
 			} - ${categoryText} угги UGG. Цена ${product.price.toLocaleString()}₽. Качественные угги с бесплатной доставкой по Москве!`,
-			url: `https://plgyugg.vercel.app/product/${id}`,
+			url: `https://plgyugg.ru/product/${id}`,
 			siteName: 'UGG Москва',
 			images: product.images[0]
 				? [
 						{
 							url: product.images[0].startsWith('http')
 								? product.images[0]
-								: `https://plgyugg.vercel.app${product.images[0]}`,
+								: `https://plgyugg.ru${product.images[0]}`,
 							width: 1200,
 							height: 1200,
 							alt: `${product.title} - купить в Москве недорого`,
@@ -70,7 +70,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 				? [
 						product.images[0].startsWith('http')
 							? product.images[0]
-							: `https://plgyugg.vercel.app${product.images[0]}`,
+							: `https://plgyugg.ru${product.images[0]}`,
 				  ]
 				: [],
 		},

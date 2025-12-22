@@ -8,7 +8,7 @@
 2. Войдите в аккаунт Google
 3. Нажмите "Добавить ресурс"
 4. Выберите "Префикс URL"
-5. Введите: `https://ggoose.vercel.app`
+5. Введите: `https://plgyugg.ru`
 
 ### Шаг 2: Подтверждение владения
 
@@ -35,13 +35,13 @@
 ### Приоритетные URL для индексации:
 
 ```
-https://ggoose.vercel.app/
-https://ggoose.vercel.app/women
-https://ggoose.vercel.app/men
-https://ggoose.vercel.app/collections/winter
-https://ggoose.vercel.app/super-star
-https://ggoose.vercel.app/size-guide
-https://ggoose.vercel.app/about
+https://plgyugg.ru/
+https://plgyugg.ru/women
+https://plgyugg.ru/men
+https://plgyugg.ru/collections/winter
+https://plgyugg.ru/super-star
+https://plgyugg.ru/size-guide
+https://plgyugg.ru/about
 ```
 
 ## 3. Google My Business
@@ -53,7 +53,7 @@ https://ggoose.vercel.app/about
 3. Введите название: "Golden Goose Russia"
 4. Выберите категорию: "Магазин обуви"
 5. Добавьте адрес (если есть физический магазин)
-6. Укажите сайт: `https://ggoose.vercel.app`
+6. Укажите сайт: `https://plgyugg.ru`
 
 ## 4. Дополнительные действия
 

@@ -5,7 +5,7 @@
   
   <!-- Главная страница -->
   <url>
-    <loc>https://plgyugg.vercel.app/</loc>
+    <loc>https://plgyugg.ru/</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
@@ -13,7 +13,7 @@
   
   <!-- Женские угги -->
   <url>
-    <loc>https://plgyugg.vercel.app/women</loc>
+    <loc>https://plgyugg.ru/women</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -21,7 +21,7 @@
   
   <!-- Мужские угги -->
   <url>
-    <loc>https://plgyugg.vercel.app/men</loc>
+    <loc>https://plgyugg.ru/men</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
@@ -29,7 +29,7 @@
   
   <!-- Коллекции -->
   <url>
-    <loc>https://plgyugg.vercel.app/collections</loc>
+    <loc>https://plgyugg.ru/collections</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -37,28 +37,28 @@
   
   <!-- Популярные коллекции -->
   <url>
-    <loc>https://plgyugg.vercel.app/collections?collection=Classic+Mini</loc>
+    <loc>https://plgyugg.ru/collections?collection=Classic+Mini</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://plgyugg.vercel.app/collections?collection=Ultra+Mini</loc>
+    <loc>https://plgyugg.ru/collections?collection=Ultra+Mini</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://plgyugg.vercel.app/collections?collection=Tazz</loc>
+    <loc>https://plgyugg.ru/collections?collection=Tazz</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   
   <url>
-    <loc>https://plgyugg.vercel.app/collections?collection=Tasman</loc>
+    <loc>https://plgyugg.ru/collections?collection=Tasman</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -66,7 +66,7 @@
   
   <!-- Контакты -->
   <url>
-    <loc>https://plgyugg.vercel.app/contact</loc>
+    <loc>https://plgyugg.ru/contact</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
@@ -74,7 +74,7 @@
   
   <!-- О нас -->
   <url>
-    <loc>https://plgyugg.vercel.app/about</loc>
+    <loc>https://plgyugg.ru/about</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
@@ -82,28 +82,28 @@
   
   <!-- Дополнительные коллекции -->
   <url>
-    <loc>https://plgyugg.vercel.app/collections?collection=Platform</loc>
+    <loc>https://plgyugg.ru/collections?collection=Platform</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
-    <loc>https://plgyugg.vercel.app/collections?collection=Neumel</loc>
+    <loc>https://plgyugg.ru/collections?collection=Neumel</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
-    <loc>https://plgyugg.vercel.app/collections?collection=Slippers</loc>
+    <loc>https://plgyugg.ru/collections?collection=Slippers</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
   
   <url>
-    <loc>https://plgyugg.vercel.app/collections?collection=Boots</loc>
+    <loc>https://plgyugg.ru/collections?collection=Boots</loc>
     <lastmod>2025-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
